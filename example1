@@ -1,0 +1,9 @@
+age = 14
+name = "Jose Miguel"
+last_name = " Junco Ramirez"
+counter = 0
+counter +=1
+message_to_name = "hello", name 
+message_to_print = "hello", last_name
+message = print(message_to_name, " ", message_to_print)
+
